@@ -15,6 +15,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.example.kryvyi.android_project.model.Book
+import com.example.kryvyi.android_project.ui.components.BackgroundWorkDemo
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -45,6 +46,8 @@ fun BookListScreen(
         Column(
             modifier = Modifier.padding(innerPadding)
         ) {
+            BackgroundWorkDemo(modifier = Modifier.fillMaxWidth())
+
             Button(
                 onClick = onRefresh,
                 enabled = !isLoading,
